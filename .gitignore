@@ -1,0 +1,29 @@
+# Local Terraform working directories and downloaded dependencies
+.terraform/
+**/.terraform/
+
+# Terraform state and backup files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable overrides and secrets
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Local Terraform plans and crash logs
+*.tfplan
+crash.log
+crash.*.log
+
+# Local Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
