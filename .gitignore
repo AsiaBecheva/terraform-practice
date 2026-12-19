@@ -10,6 +10,7 @@
 *.tfvars
 *.tfvars.json
 !*.tfvars.example
+!environments/*/terraform.tfvars
 
 # Local Terraform plans and crash logs
 *.tfplan
