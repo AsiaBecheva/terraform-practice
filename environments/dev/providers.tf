@@ -16,11 +16,3 @@ terraform {
     }
   }
 }
-
-provider "google" {
-  project     = var.project_id
-  region      = var.region
-  zone        = var.zone
-  credentials = file("../../terraform-gcp-512604-457670135457.json")
-}
-
