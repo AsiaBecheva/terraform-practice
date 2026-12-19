@@ -5,7 +5,7 @@ network_name = "asya-vpc-fourth"
 
 subnets = [
   {
-    subnet_name           = "prod-subnet-01"
+    subnet_name           = "prod-subnet-02"
     subnet_ip             = "10.20.10.0/24"
     subnet_region         = "europe-west1"
     subnet_private_access = "true"
