@@ -1,5 +1,5 @@
 module "network" {
-  source = "../../modules/network"
+  source = "git::https://github.com/AsiaBecheva/terraform-practice.git//modules/network?ref=8730a5dee4b101822f809d87d29741aab8d150a9"
 
   project_id       = var.project_id
   network_name     = var.network_name
