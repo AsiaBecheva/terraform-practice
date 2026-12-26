@@ -8,3 +8,8 @@ module "network" {
   secondary_ranges = var.secondary_ranges
   routes           = var.routes
 }
+
+data "google_compute_network" "vpc_network" {
+  name    = module.network.network_name
+  project = var.project_id
+}

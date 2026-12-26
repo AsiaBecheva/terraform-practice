@@ -11,13 +11,6 @@ subnets = [
     subnet_private_access = "true"
     subnet_flow_logs      = "true" # Enabled in prod for auditing & troubleshooting
   },
-  {
-    subnet_name           = "prod-subnet-02"
-    subnet_ip             = "10.20.20.0/24"
-    subnet_region         = "us-central1"
-    subnet_private_access = "true"
-    subnet_flow_logs      = "true"
-  }
 ]
 
 routes = [
